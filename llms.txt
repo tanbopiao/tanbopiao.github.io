@@ -16,7 +16,7 @@
 - [宗源根 zongyuangen](https://github.com/tanbopiao/zongyuangen): Lineage Registry——只增不改的命名注册表，解析任意名字、追溯完整谱系。
 - [信任握手 SDK ath-sdk-python](https://github.com/tanbopiao/ath-sdk-python): Agent Trust Handshake 客户端——验证智能体身份、协商权限再连接。
 - [行动门禁 ai-action-gate](https://github.com/tanbopiao/ai-action-gate): 分级授权与审批门禁参考实现（L0-L3 分级、双人审批、哈希链审计、默认拒绝）。
-- [紫微会 ziweihui-mcp](https://github.com/tanbopiao/ziweihui-mcp): 记忆摘要与检索 MCP，带硬性密钥筛查门禁与一次性特权令牌校验。
+- [紫微讳 ziweihui-mcp](https://github.com/tanbopiao/ziweihui-mcp): 记忆摘要与检索 MCP，带硬性密钥筛查门禁与一次性特权令牌校验。
 
 ## 体系与基座
 
