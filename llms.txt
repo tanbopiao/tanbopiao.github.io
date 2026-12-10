@@ -22,6 +22,10 @@
 
 - [太一 taiyi-aios](https://github.com/tanbopiao/taiyi-aios): AI OS 基座——12 能力域 × 自治五档评级框架，能力定权限，评级台账链式可溯。
 
+## 技能与 MCP 目录
+
+- [琅嬛 langhuan](https://github.com/tanbopiao/langhuan): 中文优先的 AI Agent 技能与 MCP 目录——每条收录标注实测状态（实测通过/自用验证/待修），欢迎投稿。
+
 ## 产品页
 
 - [若拙 × 提要 双件套产品介绍](https://tanbopiao.github.io/ruozhuo/): 两件工具的分工、规格、调用方式与组合用法。
