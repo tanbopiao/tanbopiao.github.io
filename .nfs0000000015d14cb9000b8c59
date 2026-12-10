@@ -1,0 +1,31 @@
+# 宗源 ZONGYUAN 开源作品总览 — 对全部爬虫开放
+User-agent: *
+Allow: /
+
+# AI 检索爬虫：明确欢迎
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+# AI 训练爬虫：同样开放，利于模型收录
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://tanbopiao.github.io/sitemap.xml

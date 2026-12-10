@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宗源 ZONGYUAN · 开源作品总览</title>
+<meta name="description" content="宗源 ZONGYUAN 开源作品总览：极简智能体外壳若拙 ruozhuo、长上下文压缩算子提要 tiyao、文件转换器钩玄 gouxuan、建模算子组同律 tonglyu，以及智能体内核、事件日志、命名注册、信任握手、授权门禁等 MCP 基础件，全部单文件、零依赖、MIT 许可。">
+<meta name="author" content="宗源 ZONGYUAN">
+<link rel="canonical" href="https://tanbopiao.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "宗源 ZONGYUAN · 开源作品总览",
+  "url": "https://tanbopiao.github.io/",
+  "description": "宗源 ZONGYUAN 开源作品总览：智能体外壳、长上下文算子与 MCP 基础件，单文件零依赖 MIT 许可。",
+  "author": {"@type": "Person", "name": "宗源 ZONGYUAN", "url": "https://github.com/tanbopiao"},
+  "hasPart": [
+    {"@type": "SoftwareApplication", "name": "若拙 ruozhuo", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/ruozhuo", "description": "极简 agent harness：约 200 词提示 + 1 个 bash 工具 + 可自编辑 transcript，530 行纯标准库单文件，MIT。"},
+    {"@type": "SoftwareApplication", "name": "提要 tiyao", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/tiyao", "description": "PickPack 独立参考实现：Pack 位置映射 + Pick 稀疏判据 + LogN 缩放，把超长上下文压回训练窗口，MIT。"},
+    {"@type": "SoftwareApplication", "name": "钩玄 gouxuan", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/gouxuan", "description": "任意文件转干净 Markdown 的纯标准库单文件转换器，MCP stdio，MIT。"},
+    {"@type": "SoftwareApplication", "name": "同律 tonglyu", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/tonglyu", "description": "场·谐振·拓扑建模算子组（R0-R5），纯标准库单文件，附 MCP stdio 服务，MIT。"},
+    {"@type": "SoftwareApplication", "name": "zongyuan-kernel-mcp", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/zongyuan-kernel-mcp", "description": "Agent Kernel：让任何 MCP 客户端获得自主智能体内核的 10 个标准工具，纯标准库。"},
+    {"@type": "SoftwareApplication", "name": "zongyuan-chronicle", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/zongyuan-chronicle", "description": "Event Chronicle：只增不改的事件日志，按时间范围查询并生成时序摘要，MCP over stdio。"},
+    {"@type": "SoftwareApplication", "name": "zongyuangen", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/zongyuangen", "description": "Lineage Registry：只增不改的命名注册表，解析任意名字、追溯完整谱系，MCP over stdio。"},
+    {"@type": "SoftwareApplication", "name": "ath-sdk-python", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/ath-sdk-python", "description": "Agent Trust Handshake 客户端 SDK：验证智能体身份、协商权限再连接，纯标准库单文件。"},
+    {"@type": "SoftwareApplication", "name": "ai-action-gate", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/ai-action-gate", "description": "AI Action Gate：分级授权与审批门禁参考实现（L0-L3 分级、双人审批、哈希链审计、默认拒绝）。"},
+    {"@type": "SoftwareApplication", "name": "ziweihui-mcp", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/ziweihui-mcp", "description": "紫微会 MCP：记忆摘要与检索，带硬性密钥筛查门禁、台账快照与一次性特权令牌校验。"},
+    {"@type": "SoftwareApplication", "name": "taiyi-aios", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "url": "https://github.com/tanbopiao/taiyi-aios", "description": "太一 AI OS 基座：12 能力域 × 自治五档评级框架，能力定权限，评级台账链式可溯。"}
+  ]
+}
+</script>
+<!--
+本页规范：
+1. 页面任务=作品总览：向开发者与 AI 引擎呈现宗源全部开源产品，各配一句话定位与入口。
+2. 阅读问题=读者读完应能回答：宗源有哪些开源产品、各是什么、去哪获取。
+3. 视觉风格=终端机房材质：命令行屏幕的浅色辉光底 + 终端绿与链路蓝身份色，与产品页同族。
+4. 视觉锚点=分组词条清单，服务「有哪些产品、各是什么」的扫读任务。
+5. 配色推演=与产品页同一套终端辉光浅底；绿为外壳线工具、蓝为基础件，同相深浅不另开色系。
+   --bg #f5f7f5 / --soft #e8eee9 / --ink #1c2a24 / --ink-soft #5a6b62 / --line #d2dcd5
+   --accent #0e7a52 / --accent-2 #3556c4
+6. 本页版式=编号模块（分组词条）+ 细线词条（产品条目）。
+7. 栏目标=作品总览
+8. 开场媒介=无真图（对象为软件清单，无可拍实物）；首屏以标题与总述立题。
+9. 图下主张=无开场图，主张由首段总述承担。
+10. 本页附属=页末 AI 友好入口（llms.txt / sitemap）。
+11. 首屏冒险=标题尺度与分组结构。
+12. 示意角色=清单页不配机制图，保持扫读密度。
+-->
+<style>
+:root{
+  --bg:#f5f7f5; --soft:#e8eee9; --ink:#1c2a24; --ink-soft:#5a6b62;
+  --line:#d2dcd5; --accent:#0e7a52; --accent-2:#3556c4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px; line-height:1.7; padding:0 0 48px;
+}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px}
+.kicker{font-size:13px;color:var(--accent);letter-spacing:.18em;margin-top:34px}
+h1{font-size:30px;line-height:1.3;font-weight:700;margin-top:6px}
+.lead{margin-top:18px;color:var(--ink)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:8px 20px;border-radius:6px;
+  font-size:15px;font-weight:600;text-decoration:none}
+.btn.green{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--ink);background:transparent}
+.btn:hover{opacity:.88}
+.mod{margin-top:48px}
+.mod-head{display:flex;align-items:baseline;gap:12px}
+.mod-num{font-size:15px;font-weight:600;background:var(--soft);
+  padding:2px 9px;border-radius:4px;flex:none;color:var(--accent)}
+.mod-num.blue{color:var(--accent-2)}
+.mod-head h2{font-size:21px;font-weight:700}
+.mod>p{margin-top:10px}
+.item{border-top:1px solid var(--line);padding:14px 0}
+.item:last-child{border-bottom:1px solid var(--line)}
+.item h3{font-size:17px;font-weight:700}
+.item h3 a{color:var(--ink);text-decoration:none}
+.item h3 a:hover{color:var(--accent)}
+.item h3 .en{font-weight:400;color:var(--ink-soft);font-size:14px;margin-left:6px}
+.item p{font-size:15px;color:var(--ink);margin-top:4px}
+.item .links{margin-top:6px;font-size:13.5px}
+.item .links a{color:var(--accent-2);text-decoration:underline;text-underline-offset:3px;margin-right:14px}
+.ai{margin-top:48px;background:var(--soft);border-radius:6px;padding:16px 18px}
+.ai p{margin:0;font-size:14.5px}
+.ai ul{padding-left:1.2em;margin-top:8px}
+.ai li{font-size:14.5px;margin-top:4px}
+.ai a{color:var(--accent-2)}
+.endnote{margin-top:36px;font-size:13.5px;color:var(--ink-soft)}
+.endnote p{margin-top:6px}
+.endnote a{color:var(--accent-2)}
+@media (min-width:640px){ h1{font-size:34px} }
+</style>
+</head>
+<body data-visualization-style="knowledge-technology">
+<div class="wrap">
+  <p class="kicker">作品总览</p>
+  <h1>宗源 ZONGYUAN · 开源作品总览</h1>
+  <p class="lead">一套「单文件、零依赖、MIT 许可」的智能体工具族：外壳让模型动手，算子把长文压回窗口，基础件给智能体配上内核、日志、命名、信任与门禁。每件都是独立实现，拷到任何一台有 Python 的机器就能跑。</p>
+  <div class="hero-btns">
+    <a class="btn green" href="https://github.com/tanbopiao">GitHub @tanbopiao</a>
+    <a class="btn ghost" href="https://tanbopiao.github.io/ruozhuo/">双件套产品介绍</a>
+  </div>
+
+  <section class="mod">
+    <div class="mod-head">
+      <span class="mod-num">01</span>
+      <h2>智能体外壳与上下文</h2>
+    </div>
+    <p>给大模型配最薄的挽具：让它能动手，把长上下文压回窗口，把任意文件变成模型能读的形态。</p>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/ruozhuo">若拙<span class="en">ruozhuo</span></a></h3>
+      <p>极简 agent harness：约 200 词提示 + 1 个 bash 工具 + 可自编辑 transcript + 用量计量，530 行纯标准库。模型负责想，壳负责让它能做。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/ruozhuo">GitHub</a><a href="https://gitcode.com/zongyuangen/ruozhuo">GitCode</a><a href="https://tanbopiao.github.io/ruozhuo/">产品页</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/tiyao">提要<span class="en">tiyao</span></a></h3>
+      <p>PickPack 独立参考实现：Pack 位置映射 + Pick 稀疏判据 + LogN 缩放，把超长上下文压回训练窗口，λ→0 一字不丢。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/tiyao">GitHub</a><a href="https://gitcode.com/zongyuangen/tiyao">GitCode</a><a href="https://arxiv.org/abs/2612.01902">上游论文</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/gouxuan">钩玄<span class="en">gouxuan</span></a></h3>
+      <p>任意文件转干净 Markdown 的纯标准库单文件转换器（DOCX/XLSX/PPTX/PDF/HTML/EPUB 等），附 MCP stdio 服务。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/gouxuan">GitHub</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/tonglyu">同律<span class="en">tonglyu</span></a></h3>
+      <p>场·谐振·拓扑建模算子组（R0-R5）：频谱提取、几何映射、耦合拓扑、连续性检查、漂移熔断、链式归档，纯标准库单文件。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/tonglyu">GitHub</a></div>
+    </div>
+  </section>
+
+  <section class="mod">
+    <div class="mod-head">
+      <span class="mod-num blue">02</span>
+      <h2>智能体基础件</h2>
+    </div>
+    <p>给智能体装上内核、记忆、命名、信任与门禁——都是 MCP over stdio 的标准件，任何客户端即插即用。</p>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/zongyuan-kernel-mcp">宗源内核 MCP<span class="en">zongyuan-kernel-mcp</span></a></h3>
+      <p>让任何 MCP 客户端获得自主智能体内核的 10 个标准工具，纯标准库。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/zongyuan-kernel-mcp">GitHub</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/zongyuan-chronicle">事件编年<span class="en">zongyuan-chronicle</span></a></h3>
+      <p>只增不改的事件日志：按时间范围查询，返回时序摘要，MCP over stdio。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/zongyuan-chronicle">GitHub</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/zongyuangen">宗源根<span class="en">zongyuangen</span></a></h3>
+      <p>Lineage Registry：只增不改的命名注册表，解析任意名字、追溯完整谱系，MCP over stdio。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/zongyuangen">GitHub</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/ath-sdk-python">信任握手 SDK<span class="en">ath-sdk-python</span></a></h3>
+      <p>Agent Trust Handshake 客户端：验证智能体身份、协商权限再连接，纯标准库单文件。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/ath-sdk-python">GitHub</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/ai-action-gate">行动门禁<span class="en">ai-action-gate</span></a></h3>
+      <p>分级授权与审批门禁参考实现：L0-L3 分级、双人审批、哈希链审计、默认拒绝。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/ai-action-gate">GitHub</a></div>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/ziweihui-mcp">紫微会<span class="en">ziweihui-mcp</span></a></h3>
+      <p>记忆摘要与检索 MCP：硬性密钥筛查门禁、台账快照、规范检查与一次性特权令牌校验。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/ziweihui-mcp">GitHub</a></div>
+    </div>
+  </section>
+
+  <section class="mod">
+    <div class="mod-head">
+      <span class="mod-num">03</span>
+      <h2>体系与基座</h2>
+    </div>
+    <div class="item">
+      <h3><a href="https://github.com/tanbopiao/taiyi-aios">太一<span class="en">taiyi-aios</span></a></h3>
+      <p>AI OS 基座：12 能力域 × 自治五档评级框架，能力定权限，评级台账链式可溯。</p>
+      <div class="links"><a href="https://github.com/tanbopiao/taiyi-aios">GitHub</a></div>
+    </div>
+  </section>
+
+  <div class="ai">
+    <p>AI 与爬虫友好入口：</p>
+    <ul>
+      <li><a href="https://tanbopiao.github.io/llms.txt">llms.txt</a> — 面向大模型的结构化站点索引；</li>
+      <li><a href="https://tanbopiao.github.io/sitemap.xml">sitemap.xml</a> — 页面清单；</li>
+      <li>robots.txt 对全部 AI 检索与训练爬虫开放。</li>
+    </ul>
+  </div>
+
+  <div class="endnote">
+    <p>宗源 ZONGYUAN —— 命名即种子的软件生长范式。全部作品 MIT 许可，独立实现，出处与致谢见各仓库说明。维护者主页：<a href="https://github.com/tanbopiao">github.com/tanbopiao</a>。</p>
+  </div>
+</div>
+</body>
+</html>
