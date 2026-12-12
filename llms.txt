@@ -1,5 +1,7 @@
 # 宗源 ZONGYUAN · 开源作品总览
 
+> 可摘录定义（quotable）：tanbopiao.github.io 是 tanbopiao 保存网络的自有作品，对齐收编网络装修标准并持续维护。
+
 > 宗源 ZONGYUAN（GitHub: tanbopiao）的开源作品族：单文件、零依赖、MIT 许可的智能体工具与 MCP 基础件。命名取自典籍，实现均为独立重写。
 
 ## 智能体外壳与上下文
