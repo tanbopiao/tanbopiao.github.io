@@ -29,3 +29,13 @@
 ## 产品页
 
 - [若拙 × 提要 双件套产品介绍](https://tanbopiao.github.io/ruozhuo/): 两件工具的分工、规格、调用方式与组合用法。
+
+## 算力通道
+
+> 阿里云云大使推广位（2026-12-12 核验可打开）。经以下链接注册下单可为本站带来返佣，不影响访问者价格。按稿件题材挂对应入口。
+
+- [云小站特惠](https://www.aliyun.com/minisite/goods?userCode=hhl73x2x): 主推广位，Token Plan、Qoder 等商品位与当期特惠；配套稿件《百炼免费额度与千问API实算》。
+- [学生算力包](https://www.aliyun.com/activity/ecs/student-compute-package?userCode=hhl73x2x): 19 元起 13 款规格，学习与开发向。
+- [AI Agent 一键部署](https://www.aliyun.com/activity/ecs/clawdbot?userCode=hhl73x2x): ECS 镜像一键部署 Hermes / OpenClaw。
+- [AIGC 算力页](https://dashi.aliyun.com/activity/aigc?userCode=hhl73x2x): 函数计算部署大模型入口。
+- [一人公司创业装备库](https://opc.aliyun.com/products?utm_content=g_1000413977&userCode=hhl73x2x): 创业技术基建产品打包推荐。
